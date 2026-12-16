@@ -220,7 +220,7 @@ export default function Certification() {
               <h3 style={{ color: '#0F1B1F', fontSize: 16, fontWeight: 700, marginBottom: 8 }}>Eight live weeks</h3>
               <p style={{ color: 'rgba(15,27,31,0.7)', fontSize: 14, lineHeight: 1.7 }}>
                 One 90-minute live session a week, evenings, with the module&#39;s chapter, worksheet, and check
-                completed at your own pace around your practice. The cohort takes Thanksgiving week off.
+                completed at your own pace around your practice.
               </p>
             </div>
             <div>
