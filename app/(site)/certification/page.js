@@ -19,7 +19,7 @@ export const metadata = {
   alternates: { canonical: '/certification' },
   title: 'Practitioner Certification | Thompson Coaching Method',
   description:
-    'The Thompson Coaching Method Practitioner Certification. A coaching method for licensed clinicians, certified on recorded and documented work. Cohort 1 starts the week of October 12, 2026. Eight seats. $299.',
+    'The Thompson Coaching Method Practitioner Certification. A coaching method for licensed clinicians, certified on recorded and documented work. Cohort 1 does not have a start date yet. Eight seats. $299.',
 }
 
 const MODULES = [
@@ -87,7 +87,7 @@ export default function Certification() {
             an evidence file an independent reviewer scores. The certificate states exactly what you demonstrated.
           </p>
           <p style={{ color: 'rgba(245,240,232,0.55)', fontSize: 15, lineHeight: 1.7, maxWidth: 620, marginBottom: 36 }}>
-            Cohort 1 starts the week of October 12, 2026. Eight seats. First cohort.
+            Cohort 1 does not have a start date yet. Eight seats. First cohort.
           </p>
           <div style={{ display: 'flex', gap: 16, flexWrap: 'wrap', marginBottom: 48 }}>
             <EnrollButton />
@@ -96,7 +96,7 @@ export default function Certification() {
             </a>
           </div>
           <div style={{ display: 'flex', gap: 14, flexWrap: 'wrap' }}>
-            <FactPill label="Starts" value="Week of Oct 12, 2026" />
+            <FactPill label="Starts" value="Date not yet set" />
             <FactPill label="Seats" value="Eight" />
             <FactPill label="Price" value="$299" />
             <FactPill label="Format" value="Live cohort + recorded practice" />
@@ -213,7 +213,7 @@ export default function Certification() {
         <div className="max-w-4xl mx-auto">
           <p style={{ color: '#D8AB69', fontSize: 10, fontWeight: 700, letterSpacing: '0.2em', textTransform: 'uppercase', marginBottom: 12 }}>Cohort 1</p>
           <h2 style={{ color: '#0F1B1F', fontSize: 'clamp(28px, 4vw, 40px)', fontWeight: 300, marginBottom: 28, lineHeight: 1.2 }}>
-            The week of October 12, 2026.
+            The start date is not set yet.
           </h2>
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))', gap: 24, marginBottom: 32 }}>
             <div>
