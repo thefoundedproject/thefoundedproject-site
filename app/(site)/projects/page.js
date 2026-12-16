@@ -95,13 +95,42 @@ const COMMUNITY = [
   },
 ]
 
+// Courses with their own page on this site. Wording comes from /golden-eight
+// and /certification so the two places never disagree.
+const COURSES = [
+  {
+    name: 'Golden Eight',
+    url: '/golden-eight',
+    domain: 'A ten-week Baduanjin course',
+    tag: 'Movement · Qigong · Practice',
+    audience: 'Thoughtful beginners · Returning practitioners · Anyone who prefers choice over performance pressure',
+    description: 'A ten-week live course in Baduanjin, a sequence of eight slow movements with roots in Chinese practice going back centuries. Stephen Thompson teaches each one from the ground up, with a seated version of every movement. The next cohort starts in early 2027.',
+    features: ['Ten live weekly sessions', 'A standing and a seated version of every movement', 'Workbook and practice videos', 'A micropractice menu for busy days', 'A practice plan sized to your week', 'Five evidence lanes for every claim'],
+    color: '#1E2A22',
+    status: 'Forthcoming',
+    statusColor: '#C88A00',
+  },
+  {
+    name: 'Practitioner Certification',
+    url: '/certification',
+    domain: 'Thompson Coaching Method',
+    tag: 'Certification · Coaching · Clinicians',
+    audience: 'Licensed clinicians · Health practitioners adding coaching to their working week',
+    description: 'A coaching method for licensed clinicians, built by Stephen Thompson and certified on evidence: you prove from recordings and notes that you run the structure to standard. The start date for Cohort 1 is still to be set. Eight seats. $299.',
+    features: ['What Coaching Is', 'The Session', 'Core Skills Lab', 'Right-Sized Goals', 'Retention, Setbacks, and Renewal', 'Discovery, Intake, and Ethical Conversion', 'Scope and Ethics', 'Practice Standards and Readiness'],
+    color: '#22303A',
+    status: 'In Progress',
+    statusColor: '#C88A00',
+  },
+]
+
 // The same six domains as /about, so both pages draw one map of the work.
 // Cards are looked up by name; a domain with no detailed card here is
-// skipped rather than shown empty (Health has none yet).
-const BY_NAME = Object.fromEntries([...PLATFORMS, ...SERVICES, ...COMMUNITY].map(p => [p.name, p]))
+// skipped rather than shown empty.
+const BY_NAME = Object.fromEntries([...PLATFORMS, ...SERVICES, ...COMMUNITY, ...COURSES].map(p => [p.name, p]))
 const DOMAINS = [
-  { eyebrow: 'Self-Governance', title: 'Setting your own direction, and keeping it.', names: ['The Founded', 'Founded Emerging'] },
-  { eyebrow: 'Health', title: 'Care and practice for the body that does the living.', names: [] },
+  { eyebrow: 'Self-Governance', title: 'Setting your own direction, and keeping it.', names: ['The Founded', 'Founded Emerging', 'Practitioner Certification'] },
+  { eyebrow: 'Health', title: 'Care and practice for the body that does the living.', names: ['Golden Eight'] },
   { eyebrow: 'Community', title: 'People to do the hard work alongside.', names: ['Rooted Reclaimers', 'BLACC Retreats'] },
   { eyebrow: 'Work & Economy', title: 'Decisions and ownership where you earn a living.', names: ['GreyDoc Consulting'] },
   { eyebrow: 'Civics', title: 'A say in who governs, and how.', names: ['GroundedVote'] },
@@ -152,10 +181,11 @@ function ProjectCard({ name, url, appStore, domain, tag, audience, description, 
         {(url || appStore) && (
           <div className="flex flex-wrap gap-3 mt-8">
             {url && (
-              <a href={url} target="_blank" rel="noopener noreferrer"
+              // A page on this site opens in the same tab; another site opens in a new one.
+              <a href={url} {...(url.startsWith('/') ? {} : { target: '_blank', rel: 'noopener noreferrer' })}
                 style={{ backgroundColor: '#D8AB69', color: '#0F1B1F' }}
                 className="inline-block px-5 py-2.5 text-sm font-semibold rounded hover:opacity-90 transition-opacity w-fit">
-                Visit Site →
+                {url.startsWith('/') ? 'Learn more →' : 'Visit Site →'}
               </a>
             )}
             {appStore && (
