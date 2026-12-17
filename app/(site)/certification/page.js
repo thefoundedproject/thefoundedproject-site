@@ -2,18 +2,19 @@
 // One line controls the enrollment button. Stripe is live (Rooted Reclaimers
 // LLC, public name The Founded Project LLC), but no payment link exists yet
 // for this specific course, so STRIPE_PAYMENT_LINK is empty and the button
-// reads "Reserve a seat", opening an email to docthompsondacmdc@gmail.com with
-// the subject filled in. Create a one-time $299 price + payment link in
+// reads "Get notified when enrollment opens", opening an email to
+// docthompsondacmdc@gmail.com with the subject filled in. It does not hold a
+// seat or collect payment, and Cohort 1 has no date yet, so it says so. Create a one-time $299 price + payment link in
 // Stripe, paste the link between the quotes below, and the button becomes
 // Stripe checkout. Nothing else on the page changes.
 const STRIPE_PAYMENT_LINK = ''
 
-const RESERVE_MAILTO =
+const NOTIFY_MAILTO =
   'mailto:docthompsondacmdc@gmail.com?subject=' +
-  encodeURIComponent('Reserve a seat: Thompson Coaching Method Certification, Cohort 1')
+  encodeURIComponent('Certification: notify me when Cohort 1 enrollment opens')
 
-const ENROLL_HREF = STRIPE_PAYMENT_LINK || RESERVE_MAILTO
-const ENROLL_LABEL = STRIPE_PAYMENT_LINK ? 'Enroll · $299' : 'Reserve a seat'
+const ENROLL_HREF = STRIPE_PAYMENT_LINK || NOTIFY_MAILTO
+const ENROLL_LABEL = STRIPE_PAYMENT_LINK ? 'Enroll · $299' : 'Get notified when enrollment opens'
 
 export const metadata = {
   alternates: { canonical: '/certification' },
