@@ -46,7 +46,7 @@ const INITIATIVES = [
     name: 'Rooted Reclaimers',
     eyebrow: 'Reclamation · community · healing',
     description: 'A ritual object for returning to the body, the breath, and the community practices that hold us.',
-    nodeHref: '/about#rooted',
+    nodeHref: 'https://rootedreclaimers.com',
     nodeLabel: 'Meet Rooted Reclaimers',
     products: [
       { brand: 'Rooted Reclaimers', name: 'ROOTED Soy Candle', price: 'From $19.99', image: '/store/rooted-candle.jpg', href: 'https://www.etsy.com/listing/4585811539/rooted-soy-candle-fresh-balsam-amber-jar', note: 'Fresh balsam in an amber jar, made for returning to what holds you.' },

@@ -131,11 +131,11 @@ export default function About() {
                   { label: 'Journey from the Edge', href: 'https://www.amazon.com/dp/B0GTXBZGJY' },
                   { label: 'GroundedVote', href: 'https://groundedvote.com' },
                   { label: 'RhetoricalPoints', href: 'https://rhetoricalpoints.com' },
-                  { label: 'GreyDoc Consulting', href: 'https://greydoc.com' },
+                  { label: 'GreyDoc Consulting', href: 'https://greydocconsulting.com' },
                   { label: 'Founded Emerging', href: 'https://thefoundedemerging.app' },
                 ].map((item) => (
                   <li key={item.label}>
-                    <a href={item.href} target="_blank" rel="noopener noreferrer"
+                    <a href={item.href} {...(item.href.startsWith('/') ? {} : { target: '_blank', rel: 'noopener noreferrer' })}
                       style={{ color: 'rgba(245,240,232,0.6)', textDecoration: 'none', fontSize: '13px', borderBottom: '1px solid rgba(216,171,105,0.2)', paddingBottom: '2px', display: 'inline-block' }}>
                       {item.label} →
                     </a>
@@ -186,7 +186,7 @@ export default function About() {
             eyebrow="Community"
             title="People to do the hard work alongside."
             nodes={[
-              { tag: 'Community · Healing · Reclamation', name: 'Rooted Reclaimers', status: 'Live', desc: 'The community layer of the Thompson Ecosystem. Trauma-informed education, movement, breathwork, nutrition, and connection. Daily work, done together.' },
+              { tag: 'Community · Healing · Reclamation', name: 'Rooted Reclaimers', status: 'Live', desc: 'The community layer of the Thompson Ecosystem. Trauma-informed education, movement, breathwork, nutrition, and connection. Daily work, done together.', href: 'https://rootedreclaimers.com' },
               { tag: 'Retreat · Healing · Brotherhood', name: 'BLACC Retreats', status: 'Live', desc: 'Healing-centered retreat experiences for Black men and communities. Space. Brotherhood. Practice. The conditions reclamation needs.' },
             ]}
           />
@@ -195,7 +195,7 @@ export default function About() {
             eyebrow="Work & Economy"
             title="Decisions and ownership where you earn a living."
             nodes={[
-              { tag: 'Corporate Wellness · AI Training', name: 'GreyDoc Consulting', status: 'Live', desc: 'Clinician, author, and builder of systems for human reclamation. Corporate wellness, integrative health consulting, and responsible AI deployment for organizations.', href: 'https://greydoc.com' },
+              { tag: 'Corporate Wellness · AI Training', name: 'GreyDoc Consulting', status: 'Live', desc: 'Clinician, author, and builder of systems for human reclamation. Corporate wellness, integrative health consulting, and responsible AI deployment for organizations.', href: 'https://greydocconsulting.com' },
               { tag: 'Method · Problem Solving · Facilitation', name: 'The Better Question', status: 'In Progress', desc: 'One method in three forms: a team game, a recursive problem-solving experience for executives, and a facilitation format for community decisions. Each round tests a problem for viability, then sustainability, then reproducibility, and closes on a question that rewrites it.' },
             ]}
           />
@@ -292,7 +292,7 @@ export default function About() {
             <a href="/speaking" style={{ backgroundColor: '#D8AB69', color: '#0F1B1F' }} className="px-6 py-3 text-sm font-semibold rounded hover:opacity-90 transition-opacity">
               Speaking
             </a>
-            <a href="https://greydoc.com" target="_blank" rel="noopener noreferrer"
+            <a href="https://greydocconsulting.com" target="_blank" rel="noopener noreferrer"
               style={{ border: '1px solid rgba(216,171,105,0.4)', color: '#D8AB69' }}
               className="px-6 py-3 text-sm font-semibold rounded hover:bg-white/5 transition-colors">
               GreyDoc Consulting

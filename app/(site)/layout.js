@@ -38,7 +38,7 @@ function Footer() {
           <div>
             <div className="text-white text-sm font-semibold mb-4 uppercase tracking-wider">Services</div>
             <ul className="space-y-2 text-sm">
-              <li><a href="https://greydoc.com" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors">GreyDoc Consulting</a></li>
+              <li><a href="https://greydocconsulting.com" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors">GreyDoc Consulting</a></li>
               <li><a href="/certification" className="hover:text-white transition-colors">Certification</a></li>
               <li><a href="/golden-eight" className="hover:text-white transition-colors">Golden Eight</a></li>
               <li><a href="/speaking" className="hover:text-white transition-colors">Speaking</a></li>

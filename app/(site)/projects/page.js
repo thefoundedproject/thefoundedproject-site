@@ -60,8 +60,8 @@ const PLATFORMS = [
 const SERVICES = [
   {
     name: 'GreyDoc Consulting',
-    url: 'https://greydoc.com',
-    domain: 'greydoc.com',
+    url: 'https://greydocconsulting.com',
+    domain: 'greydocconsulting.com',
     tag: 'Corporate Wellness · AI Training · Integrative Health',
     audience: 'Organizations · Enterprises · Healthcare institutions · Leadership teams',
     description: 'Clinician, author, and builder of systems for human reclamation. Corporate wellness, integrative health consulting, and responsible AI deployment for organizations. Burnout prevention, moral distress, and professional sustainability.',
@@ -75,6 +75,8 @@ const SERVICES = [
 const COMMUNITY = [
   {
     name: 'Rooted Reclaimers',
+    url: 'https://rootedreclaimers.com',
+    domain: 'rootedreclaimers.com',
     tag: 'Community · Healing · Reclamation',
     audience: 'Trauma survivors · People in reclamation · Black and Brown communities',
     description: 'The community layer of the Thompson Ecosystem. Trauma-informed education, movement, breathwork, nutrition, and connection. Daily work, done together.',

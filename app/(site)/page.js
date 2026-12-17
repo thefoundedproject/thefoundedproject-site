@@ -887,7 +887,7 @@ export default function Home() {
                 title: 'Trust between people.',
                 body: 'Your closest relationships have been through years of misunderstood signals, old hurts, and patterns you’ve repeated since you were a kid. You may have noticed yourself shutting down before you can catch what set it off. Like when a comment shifts the whole evening, or when a text takes too long to come back and you’re already telling yourself a story about why. Our goal is to call out those patterns, find the people who actually show up for you, and build some structure for honest conversation.',
                 tools: [
-                  { name: 'Rooted Reclaimers', href: '/about#rooted' },
+                  { name: 'Rooted Reclaimers', href: 'https://rootedreclaimers.com' },
                   { name: 'P/AIRS Bodywork', href: null },
                   { name: 'Founded Emerging', href: 'https://thefoundedemerging.app' },
                 ],
@@ -900,7 +900,7 @@ export default function Home() {
                 tools: [
                   { name: 'The Founded', href: 'https://thefounded.app' },
                   { name: 'Founded Emerging', href: 'https://thefoundedemerging.app' },
-                  { name: 'GreyDoc Consulting', href: 'https://greydoc.com' },
+                  { name: 'GreyDoc Consulting', href: 'https://greydocconsulting.com' },
                 ],
                 delay: 160,
               },
@@ -970,7 +970,7 @@ export default function Home() {
           </Reveal>
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(260px, 1fr))', gap: 16, marginBottom: 60 }}>
             {[
-              { tag: 'Memoir · Trauma · Reclamation', name: 'Journey from the Edge', desc: 'The body learns to survive. This book honors those adaptations, names the cost, and walks the road back to choice. On Amazon now.', href: 'https://www.amazon.com/dp/B0GTXBZGJY', nextLabel: 'Rooted Reclaimers community', nextHref: '/about#rooted', status: 'Live', delay: 0 },
+              { tag: 'Memoir · Trauma · Reclamation', name: 'Journey from the Edge', desc: 'The body learns to survive. This book honors those adaptations, names the cost, and walks the road back to choice. On Amazon now.', href: 'https://www.amazon.com/dp/B0GTXBZGJY', nextLabel: 'Rooted Reclaimers community', nextHref: 'https://rootedreclaimers.com', status: 'Live', delay: 0 },
               { tag: 'Somatic · Clinical · Practitioner', name: 'P/AIRS Bodywork', desc: 'A practitioner manual for daily somatic work. Touch. Conversation. Nervous system practice you can pick up between clients.', nextLabel: 'The Founded', nextHref: 'https://thefounded.app', status: 'Forthcoming', percent: 70, basis: 'Chapters 2 through 13 written. Chapter 1 and illustrations remain.', delay: 80 },
               { tag: 'Civic · History · Culture', name: 'A Republic Possessed: How White Supremacy and Its American Hosts', desc: 'How white supremacy outlives its defeats. After each loss, its beneficiaries adapt and bend courts, legislatures, and other institutions back toward the same hierarchy.', href: null, nextLabel: 'GroundedVote', nextHref: 'https://groundedvote.com', status: 'In Progress', percent: 80, basis: 'Full draft complete. Revision and one added chapter pending.', delay: 160 },
               { tag: 'Governance · Community · Agency', name: 'The Founded: A Human Enterprise Project', desc: 'Reclaimed agency deserves somewhere to live. Human Enterprise Theory is the structure. Built for survivors ready to protect what they built.', nextLabel: 'The Founded', nextHref: 'https://thefounded.app', status: 'Forthcoming', percent: 75, basis: 'All 45 chapters drafted and cited. Revision pass underway.', delay: 240 },
@@ -1009,7 +1009,7 @@ export default function Home() {
           </Reveal>
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(260px, 1fr))', gap: 16, marginBottom: 60 }}>
             {[
-              { tag: 'Community · Healing · Reclamation', name: 'Rooted Reclaimers', desc: 'The community layer of the Thompson Ecosystem. Trauma-informed education, movement, breathwork, nutrition, and connection. Daily work, done together.', nextLabel: 'The Founded', nextHref: 'https://thefounded.app', status: 'Live', delay: 0 },
+              { tag: 'Community · Healing · Reclamation', name: 'Rooted Reclaimers', desc: 'The community layer of the Thompson Ecosystem. Trauma-informed education, movement, breathwork, nutrition, and connection. Daily work, done together.', href: 'https://rootedreclaimers.com', nextLabel: 'The Founded', nextHref: 'https://thefounded.app', status: 'Live', delay: 0 },
               { tag: 'Youth · Governance · Leadership', name: 'Founded Emerging', desc: 'Human Enterprise Theory applied to high school and college students. Six modules teaching them the structural tools that school never gets to.', href: 'https://thefoundedemerging.app', nextLabel: 'Emerging on the App Store', nextHref: 'https://apps.apple.com/us/app/emerging/id6786498515', status: 'Live', delay: 80 },
               { tag: 'Youth · AI Literacy · Nonprofit', name: 'Youth AI Training', desc: 'AI literacy training for young people. They\'ll grow up inside systems that tech founders, governments, and ad platforms are designing right now. They deserve the language to understand it and the skill to respond. Transitioning to nonprofit.', status: 'In Progress', nextLabel: 'Founded Emerging', nextHref: 'https://thefoundedemerging.app', percent: 45, basis: 'Digital identity curriculum built and teachable inside Founded Emerging. A dedicated AI literacy track and the nonprofit filing remain.', delay: 160 },
             ].map(node => (
@@ -1031,7 +1031,7 @@ export default function Home() {
                 tag="Corporate Wellness · AI Training"
                 name="GreyDoc Consulting"
                 desc="Corporate wellness, integrative health consulting, and AI training for organizations. Burnout avoidance, moral distress, professional sustainability, and responsible AI deployment."
-                href="https://greydoc.com"
+                href="https://greydocconsulting.com"
                 nextLabel="The Founded"
                 nextHref="https://thefounded.app"
                 status="Live"
@@ -1043,7 +1043,7 @@ export default function Home() {
                 name="Rooted Reset"
                 desc="A 21-day structured reset program. Daily worksheets, breathwork protocols, and community accountability. 21 days of rebuilding from the ground up."
                 nextLabel="Rooted Reclaimers"
-                nextHref="/about#rooted"
+                nextHref="https://rootedreclaimers.com"
                 status="Live"
               />
             </Reveal>
@@ -1164,7 +1164,7 @@ export default function Home() {
           </Reveal>
 
           {[
-            { title: 'Journey from the Edge', status: 'Available on Amazon', statusColor: '#6D8B5F', desc: 'The body learns to survive. This book honors those adaptations, names the cost, and walks the road back to choice. The first volume in the Thompson Ecosystem.', link: { label: 'Buy on Amazon →', href: 'https://www.amazon.com/dp/B0GTXBZGJY' }, next: { label: 'Rooted Reclaimers', href: '/about#rooted' } },
+            { title: 'Journey from the Edge', status: 'Available on Amazon', statusColor: '#6D8B5F', desc: 'The body learns to survive. This book honors those adaptations, names the cost, and walks the road back to choice. The first volume in the Thompson Ecosystem.', link: { label: 'Buy on Amazon →', href: 'https://www.amazon.com/dp/B0GTXBZGJY' }, next: { label: 'Rooted Reclaimers', href: 'https://rootedreclaimers.com' } },
             { title: 'P/AIRS Bodywork', status: 'Forthcoming 2026', statusColor: '#D9A441', percent: 70, basis: 'Chapters 2 through 13 written. Chapter 1 and illustrations remain.', desc: 'A practitioner manual for daily somatic work. Touch. Conversation. Nervous system practice you can pick up between clients.', next: { label: 'The Founded', href: 'https://thefounded.app' } },
             { title: 'A Republic Possessed: How White Supremacy and Its American Hosts', status: 'In Progress', statusColor: '#D9A441', percent: 80, basis: 'Full draft complete. Revision and one added chapter pending.', desc: 'How white supremacy outlives its defeats. After each loss, its beneficiaries adapt and bend courts, legislatures, and other institutions back toward the same hierarchy.', next: { label: 'GroundedVote', href: 'https://groundedvote.com' } },
             { title: 'The Founded: A Human Enterprise Project', status: 'Forthcoming', statusColor: 'rgba(15,27,31,0.35)', percent: 75, basis: 'All 45 chapters drafted and cited. Revision pass underway.', desc: 'The governance framework. Structure for survivors ready to protect what they built.', next: { label: 'The Founded', href: 'https://thefounded.app' } },
@@ -1205,7 +1205,7 @@ export default function Home() {
               {[
                 { label: 'Meet Stephen Thompson', href: '/about' },
                 { label: 'Invite to speak', href: '/speaking' },
-                { label: 'GreyDoc Consulting', href: 'https://greydoc.com' },
+                { label: 'GreyDoc Consulting', href: 'https://greydocconsulting.com' },
                 { label: 'Publisher / media inquiries', href: '/contact' },
               ].map(l => (
                 <a key={l.label} href={l.href} style={{ color: 'rgba(216,171,105,0.7)', fontSize: 13, fontWeight: 600, textDecoration: 'none', borderBottom: '1px solid rgba(216,171,105,0.2)', paddingBottom: 10 }}>{l.label} →</a>
